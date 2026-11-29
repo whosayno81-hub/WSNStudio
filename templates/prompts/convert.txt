@@ -1,0 +1,30 @@
+Convert MY finished Hindi video script (below) into JSON for my video app. Do NOT rewrite or shorten my narration:
+keep every sentence exactly as I wrote it (you may only remove emojis, markdown symbols and headings from the narration,
+and write numbers as Hindi words where they are spoken). Channel: "{channel}", {type_label}, aspect ratio {aspect}.
+
+RULES
+- Each "### heading" of my script = one section (ids s01, s02 …). Use the heading as "chapter_title" (Hindi, without emojis/timestamps).
+- Split every section into beats. One beat = 1 to 3 of my sentences (about 5 to 12 seconds spoken) + ONE background picture.
+- "visual": an English description of ONE picture for an AI image generator that matches what is being said (subject, setting,
+  lighting, mood, facial expression). Never ask for text, letters, logos or captions in the picture. Adults only (say "young woman", not "girl").
+  Keep recurring people consistent: define them once in "characters" and name them in each beat's "characters".
+- "camera": a short camera move in English (Slow push-in / Slow pan / Static close-up …).
+- "overlay": "hook" for the first beat, "title" for the first beat of each numbered section, "outro" for the last beat, else "".
+  "overlay_text": max 5 Hindi words (e.g. "नंबर 1"), "overlay_sub": optional max 6 words.
+- "voice_style" per section: short English direction for the narrator (e.g. "playful, comic timing, warm").
+
+MY SCRIPT:
+{notes}
+
+Reply with ONLY this JSON (no explanation, no markdown):
+{
+  "title": "<video title in Hindi>",
+  "sections": [
+    { "id": "s01", "name": "<short English name>", "chapter_title": "<Hindi>", "voice_style": "<English>",
+      "beats": [
+        { "id": "s01-01", "vo": "<my exact Hindi sentences>", "visual": "<English picture description>", "camera": "<English>",
+          "overlay": "hook", "overlay_text": "<Hindi>", "overlay_sub": "", "characters": [] }
+      ] }
+  ],
+  "characters": [ { "name": "<name>", "look": "<fixed English appearance>" } ]
+}

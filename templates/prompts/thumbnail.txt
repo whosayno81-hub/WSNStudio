@@ -1,0 +1,5 @@
+Describe ONE striking YouTube thumbnail background image for the Hindi video "{title}" ({aspect}).
+Topic: {topic}
+It must have a clear empty area on the {text_side} for big text, one strong focal subject, high contrast, dramatic light,
+saturated colours. No text, no letters, no logos in the image. Style: {style}
+Reply with only the image prompt in English (one paragraph).

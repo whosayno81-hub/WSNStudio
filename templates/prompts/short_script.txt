@@ -1,0 +1,10 @@
+Write a NEW standalone YouTube Short (9:16, about 50 seconds, ~120 Hindi words) based on this longer video.
+It must hook in the first 2 seconds, tell one complete mini story or the single most surprising fact, and end with
+"पूरी कहानी चैनल पर देखिए".
+
+Long video title: {title}
+Long video narration:
+{script_text}
+
+Use exactly the same JSON format as before: title, sections (1 to 3 sections, ids s01…), beats with vo / visual / camera /
+overlay / overlay_text / overlay_sub, characters. First beat overlay = "hook". Reply with ONLY the JSON.

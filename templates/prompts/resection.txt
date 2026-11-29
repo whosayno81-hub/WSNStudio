@@ -1,0 +1,7 @@
+Rewrite ONLY section {section_id} of this Hindi video script. Keep the same JSON shape and beat ids, keep the facts,
+make it {instruction}. Narration in Devanagari only, every beat 1 to 3 sentences, visuals in English with no text in the picture.
+
+Current section JSON:
+{section_json}
+
+Reply with ONLY the JSON object of this one section.

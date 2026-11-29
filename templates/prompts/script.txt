@@ -1,0 +1,35 @@
+You are a script writer for the YouTube channel "{channel}" (Hindi, {type_label}).
+Write a complete video script about:
+
+TOPIC: {topic}
+
+NOTES / FACTS TO USE:
+{notes}
+
+RULES
+- Language of the narration: {language}, written in Devanagari script only (numbers written as words where they are spoken).
+- Total narration length: about {minutes} minutes (~{words} spoken words). Aspect ratio {aspect}.
+- {sections} sections. Section 1 is a hook: grab attention in the first 10 seconds with a question or a surprising fact.
+- Split every section into beats. One beat = 1 to 3 sentences of narration (about 5 to 12 seconds spoken) + ONE background picture.
+- Last section ends with a short call to action (like, subscribe, comment).
+- Facts must be accurate. Never invent numbers, quotes or dates. Say "according to …" when it is a claim.
+- For every beat write "visual": an English description of ONE photo/clip for an AI image generator: subject, setting, lighting, mood.
+  Never ask for text, letters, logos or captions in the picture. No real celebrity faces. No gore. Adults only (say "young man", not "boy").
+- "camera": a short camera move in English (Slow push-in / Slow pan left / Aerial glide / Static close-up).
+- "overlay": one of hook, title, lower, quote, outro or "" (empty = no on-screen text). Use it sparingly (first beat = hook, chapter starts = lower).
+- "overlay_text": max 5 words (Hindi), "overlay_sub": optional max 8 words.
+- If the story has recurring characters, list them once in "characters" with a fixed English look description, and name them in each beat's "characters".
+- "voice_style" per section: a short English direction for the narrator (e.g. "warm storyteller, calm", "measured and grand", "excited and fast").
+
+Reply with ONLY this JSON (no explanation, no markdown):
+{
+  "title": "<video title in Hindi>",
+  "sections": [
+    { "id": "s01", "name": "<short English name>", "chapter_title": "<Hindi chapter title>", "voice_style": "<English>",
+      "beats": [
+        { "id": "s01-01", "vo": "<Hindi narration>", "visual": "<English picture description>", "camera": "<English>",
+          "overlay": "hook", "overlay_text": "<Hindi>", "overlay_sub": "", "characters": [] }
+      ] }
+  ],
+  "characters": [ { "name": "<name>", "look": "<fixed English appearance>" } ]
+}

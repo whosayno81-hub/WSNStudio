@@ -1,0 +1,19 @@
+Write YouTube metadata for this Hindi video on the channel "{channel}".
+
+Title of the video: {title}
+Length: {length}
+Chapters (timestamps are exact, keep them):
+{chapters}
+
+Script summary (narration):
+{script_text}
+
+RULES
+- Title: Hindi + English in one line, max 95 characters, curiosity hook, no clickbait lies.
+- Description: a Hindi paragraph, then the same in English, then "Chapters / अध्याय" with every chapter as "m:ss हिंदी / English",
+  then 3 to 5 hashtags. Max 4500 characters.
+- Tags: 15 to 25 tags, mixed Hindi, Hinglish and English search phrases, total under 450 characters.
+- Also give a 1-line Instagram reel caption with hashtags, and 2 thumbnail text options (max 4 Hindi words each).
+
+Reply with ONLY this JSON:
+{ "title": "", "description": "", "tags": ["", ""], "reel_caption": "", "thumbnail_text": ["", ""] }
